@@ -1,0 +1,17 @@
+timestamp_sec,frame_no,event,prev_state,new_state
+0.8,16,person_arrived,empty,occupied
+3.55,71,person_left,occupied,empty
+6.8,136,person_arrived,empty,occupied
+7.8,156,person_left,occupied,empty
+16.55,331,person_arrived,empty,occupied
+18.3,366,person_left,occupied,empty
+23.05,461,person_arrived,empty,occupied
+27.05,541,person_left,occupied,empty
+31.05,621,person_arrived,empty,occupied
+38.55,771,person_left,occupied,empty
+46.05,921,person_arrived,empty,occupied
+48.3,966,person_left,occupied,empty
+49.3,986,person_arrived,empty,occupied
+52.8,1056,person_left,occupied,empty
+488.05,9761,person_arrived,empty,occupied
+489.8,9796,person_left,occupied,empty

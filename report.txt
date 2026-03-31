@@ -1,0 +1,30 @@
+=== Отчёт по детекции состояния столика ===
+
+Видео: video1.mp4
+ROI столика: (0, 530, 456, 408)
+Всего событий: 16
+
+Статистика времени между уходом и подходом:
+  Количество интервалов: 7
+  Среднее: 66.36 сек
+  Медиана: 4.75 сек
+  Минимум: 1.00 сек
+  Максимум: 435.25 сек
+
+События:
+  [00:00.80] person_arrived
+  [00:03.55] person_left
+  [00:06.80] person_arrived
+  [00:07.80] person_left
+  [00:16.55] person_arrived
+  [00:18.30] person_left
+  [00:23.05] person_arrived
+  [00:27.05] person_left
+  [00:31.05] person_arrived
+  [00:38.55] person_left
+  [00:46.05] person_arrived
+  [00:48.30] person_left
+  [00:49.30] person_arrived
+  [00:52.80] person_left
+  [08:08.05] person_arrived
+  [08:09.80] person_left
